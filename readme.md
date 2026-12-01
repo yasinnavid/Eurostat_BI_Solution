@@ -1,8 +1,8 @@
-# Eurostat Asylum Analytics
+# BI Framework for EUROSTAT Asylum Data
 
 ### End-to-End Business Intelligence, Data Engineering & Machine Learning Solution
 
-An end-to-end analytics solution for exploring and analyzing European asylum application trends using data from the **Eurostat API**.
+An end-to-end analytics solution for Enhancing interactive analysis and predictive insights for evidence-based decisions 
 
 The project demonstrates a complete analytical workflow:
 
@@ -248,7 +248,6 @@ eurostat-asylum-analytics/
 ├── reference/
 │   └── Country_codes.csv
 │
-├── requirements.txt
 └── README.md
 ```
 
@@ -381,4 +380,4 @@ Potential extensions include:
 
 **Yasin Navid**
 
-*Master's Thesis Project | Business Intelligence • Data Engineering • Machine Learning*
+*Master's Thesis Project | Business Intelligence*
