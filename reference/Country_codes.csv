@@ -1,0 +1,261 @@
+Code,Country_name
+CN_X_HK,China (except Hong Kong)
+EU27_2020,European Union - 27 countries (from 2020)
+EU,"European Union (EU6-1958, EU9-1973, EU10-1981, EU12-1986, EU15-1995, EU25-2004, EU27-2007, EU28-2013, EU27-2020)"
+EA,"Euro area (EA11-1999, EA12-2001, EA13-2007, EA15-2008, EA16-2009, EA17-2011, EA18-2014, EA19-2015, EA20-2023)"
+EXT_EU27_2020,Extra-EU27 (from 2020)
+BE,Belgium
+BG,Bulgaria
+CZ,Czechia
+DK,Denmark
+DE,Germany
+EE,Estonia
+IE,Ireland
+EL,Greece
+ES,Spain
+FR,France
+FX,Metropolitan France
+YT,Mayotte (FR - part of EU as of 01.01.2014)
+HR,Croatia
+IT,Italy
+CY,Cyprus
+LV,Latvia
+LT,Lithuania
+LU,Luxembourg
+HU,Hungary
+MT,Malta
+NL,Netherlands
+AT,Austria
+PL,Poland
+PT,Portugal
+RO,Romania
+SI,Slovenia
+SK,Slovakia
+FI,Finland
+SE,Sweden
+IS,Iceland
+LI,Liechtenstein
+NO,Norway
+CH,Switzerland
+UK,United Kingdom
+BA,Bosnia and Herzegovina
+ME,Montenegro
+MD,Moldova
+MK,North Macedonia
+GE,Georgia
+AL,Albania
+RS,Serbia
+TR,Türkiye
+UA,Ukraine
+XK,Kosovo*
+AD,Andorra
+BY,Belarus
+GG,Guernsey
+JE,Jersey
+CQ,Sark
+FO,Faroes
+GI,Gibraltar
+VA,Holy See
+IM,Isle of Man
+MC,Monaco
+RU,Russia
+SM,San Marino
+SJ,Svalbard and Jan Mayen
+AO,Angola
+CM,Cameroon
+CF,Central African Republic
+TD,Chad
+CG,Congo
+CD,Democratic Republic of the Congo
+GQ,Equatorial Guinea
+GA,Gabon
+ST,São Tomé and Príncipe
+BI,Burundi
+KM,Comoros
+DJ,Djibouti
+ER,Eritrea
+ET,Ethiopia
+KE,Kenya
+MG,Madagascar
+MW,Malawi
+MU,Mauritius
+MZ,Mozambique
+RW,Rwanda
+SC,Seychelles
+SO,Somalia
+UG,Uganda
+TZ,Tanzania
+ZM,Zambia
+ZW,Zimbabwe
+DZ,Algeria
+EG,Egypt
+LY,Libya
+MA,Morocco
+SS,South Sudan
+SD,Sudan
+TN,Tunisia
+EH,Western Sahara
+BW,Botswana
+LS,Lesotho
+NA,Namibia
+ZA,South Africa
+SZ,Eswatini
+BJ,Benin
+BF,Burkina Faso
+CV,Cabo Verde
+CI,Cote d'Ivoire
+GM,"Gambia, The"
+GH,Ghana
+GN,Guinea
+GW,Guinea-Bissau
+LR,Liberia
+ML,Mali
+MR,Mauritania
+NE,Niger
+NG,Nigeria
+SH,"Saint Helena, Ascension and Tristan da Cunha"
+SN,Senegal
+SL,Sierra Leone
+TG,Togo
+BM,Bermuda
+CA,Canada
+GL,Greenland
+PM,Saint Pierre and Miquelon
+US,United States
+AI,Anguilla
+AG,Antigua and Barbuda
+AW,Aruba
+BS,Bahamas
+BB,Barbados
+BQ,"Bonaire, Saint Eustatius and Saba"
+VG,British Virgin Islands
+KY,Cayman Islands
+CU,Cuba
+CW,Curaçao
+DM,Dominica
+DO,Dominican Republic
+GD,Grenada
+HT,Haiti
+JM,Jamaica
+MS,Montserrat
+AN,Netherlands Antilles
+PR,Puerto Rico
+BL,Saint Barthélemy
+KN,Saint Kitts and Nevis
+LC,Saint Lucia
+MF,Saint Martin
+VC,Saint Vincent and the Grenadines
+SX,Sint Maarten
+TT,Trinidad and Tobago
+TC,Turks and Caicos Islands
+VI,US Virgin Islands
+BZ,Belize
+CP,Clipperton
+CR,Costa Rica
+SV,El Salvador
+GT,Guatemala
+HN,Honduras
+MX,Mexico
+NI,Nicaragua
+PA,Panama
+AR,Argentina
+BO,Bolivia
+BR,Brazil
+CL,Chile
+CO,Colombia
+EC,Ecuador
+FK,Falkland Islands
+GY,Guyana
+PY,Paraguay
+PE,Peru
+SR,Suriname
+UY,Uruguay
+VE,Venezuela
+KZ,Kazakhstan
+KG,Kyrgyzstan
+TJ,Tajikistan
+TM,Turkmenistan
+UZ,Uzbekistan
+CN,China
+HK,Hong Kong
+MO,Macao
+JP,Japan
+MN,Mongolia
+KP,North Korea
+KR,South Korea
+TW,Taiwan
+AF,Afghanistan
+BD,Bangladesh
+BT,Bhutan
+IO,British Indian Ocean Territory
+IN,India
+IR,Iran
+MV,Maldives
+NP,Nepal
+PK,Pakistan
+LK,Sri Lanka
+BN,Brunei Darussalam
+KH,Cambodia
+ID,Indonesia
+LA,Laos
+MY,Malaysia
+MM,Myanmar/Burma
+PH,Philippines
+SG,Singapore
+TH,Thailand
+TL,Timor-Leste
+VN,Viet Nam
+AM,Armenia
+AZ,Azerbaijan
+BH,Bahrain
+IQ,Iraq
+IL,Israel
+JO,Jordan
+KW,Kuwait
+LB,Lebanon
+PS,Palestine*
+OM,Oman
+QA,Qatar
+SA,Saudi Arabia
+SY,Syria
+AE,United Arab Emirates
+YE,Yemen
+AU,Australia
+CX,Christmas Island
+CC,Cocos (Keeling) Islands
+HM,Heard Island and McDonald Islands
+NF,Norfolk Island
+NZ,New Zealand
+FJ,Fiji
+NC,New Caledonia
+PG,Papua New Guinea
+SB,Solomon Islands
+VU,Vanuatu
+GU,Guam
+KI,Kiribati
+MH,Marshall Islands
+FM,Federated States of Micronesia
+NR,Nauru
+MP,Northern Mariana Islands
+PW,Palau
+AS,American Samoa
+CK,Cook Islands
+PF,French Polynesia
+NU,Niue
+PN,Pitcairn Islands
+WS,Samoa
+TK,Tokelau
+TO,Tonga
+TV,Tuvalu
+WF,Wallis and Futuna
+UM,United States Minor Outlying Islands
+AQ,Antarctica
+BV,Bouvet Island
+GS,South Georgia and the South Sandwich Islands
+TF,French Southern and Antarctic Lands
+FZ,Franc Zone
+UK_OCT,British overseas countries and territories
+UNK,Unknown
+TOTAL,Total
+STLS,Stateless
+RNC,Recognised non-citizens
